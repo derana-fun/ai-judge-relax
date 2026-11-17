@@ -6,7 +6,7 @@ import { join } from 'node:path';
 
 const OUTPUT_DIR = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
-const TEXT = `The kitchen light is the only one on. A pan soaks in the sink, and the water in it has gone from hot to warm to the same temperature as the room. On the table sits a bowl of tangerines, and beside it one peel, left in a single spiral. The refrigerator hums, then stops, and the quiet it leaves behind is a little larger than before. Outside, a neighbour's porch lamp lights a square of wet pavement. A bicycle leans against the fence, not going anywhere. The clock on the stove says 8:42, and nothing is waiting on it. The tea is the colour of old oak. It cools while you hold the cup, and holding it is enough.`;
+const TEXT = `The bakery on the corner is still dark at six, except for the oven's small orange window. Rolls cool on a rack, and a thin, even layer of flour has settled on the sill. The first bus is twenty minutes away, and the cat asleep on the flour sacks has not opened one eye for it.`;
 
 const length = [...TEXT].length;
 if (TEXT.trim().length === 0) throw new Error('entry text is empty or only white space');
