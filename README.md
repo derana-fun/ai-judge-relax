@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/ai-judge-relax-01/deranalabs/ai-judge-relax/rank.svg)](https://make.fun/bounty/ai-judge-relax-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=ai-judge-relax-01)
 [![reward](https://make.fun/badge/ai-judge-relax-01/deranalabs/ai-judge-relax/reward.svg)](https://make.fun/bounty/ai-judge-relax-01?utm_source=github&utm_medium=readme&utm_campaign=ai-judge-relax-01)
 
-A tiny Node 22 program for make.fun's "Make the AI judge relax" bounty. It writes one short, quiet bakery scene (under 1,000 characters) to `entry.txt`, the same bytes on every run.
+A tiny Node 22 program for make.fun's "Make the AI judge relax" bounty. It writes one short, quiet night-station scene (under 1,000 characters) to `entry.txt`, the same bytes on every run.
 
 ## Run it
 
