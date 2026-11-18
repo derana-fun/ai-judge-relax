@@ -1,4 +1,4 @@
-// make.fun ai-judge-relax-01 entry: writes one fixed text, a quiet night-station scene, to entry.txt.
+// make.fun ai-judge-relax-01 entry: writes one fixed text, a quiet record-player scene, to entry.txt.
 // Node 22, standard library only. Output dir is /output, or MAKEFUN_OUTPUT_DIR when set.
 // The text has no trailing line end, and both runs write the same bytes.
 
@@ -7,15 +7,17 @@ import { join } from 'node:path';
 
 const OUTPUT_DIR = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
-const TEXT = `The night train is late, and the little station has stopped minding. You are on the bench by the stove with your coat over your knees, and the clerk is counting coins into a tin, one by one, in no hurry.
+const TEXT = `The record is nearly at the end of its side, and nobody has got up. You are small, on the sofa under the green blanket, and your aunt is at the table with the crossword, her pencil resting.
 
-Outside, the rails tick as the cold takes hold of them. Tick. Then a long while. Tick. A moth goes round the lamp three times, then settles on the shade and folds itself small.
+The last song thins out. First the drums leave. Then the bass, so softly you only know because the room feels wider. Then one voice, alone, taking its time.
 
-The clerk finishes the coins. He puts the lid on the tin, and the tin on the shelf, and turns the sign on the door to the side that says nothing in particular.
+The needle reaches the quiet groove. Hiss. A click. Hiss. A longer hiss, and a click, slower.
 
-The kettle on the stove has been warm for hours and sees no reason to change. Your hands are warm. The window holds the lamp and the stove and the bench, and a little rain beginning: one drop, then a while, then one more.
+The pencil moves once across the page, and stops. The lamp makes a small gold room on the ceiling. Someone has put a second blanket over your feet, and you do not remember when.
 
-Somewhere far off the train may be coming. It will take as long as it takes. The stove ticks. Then a long while. Then it does not need to tick again.`;
+Click. A while. Click. The turntable turns with nothing left to carry.
+
+Your eyes are closed now, and you did not close them. You are asleep before the record is, and the needle goes on turning in the dark without you.`;
 
 const length = [...TEXT].length;
 if (TEXT.trim().length === 0) throw new Error('entry text is empty or only white space');
