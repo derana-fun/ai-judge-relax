@@ -1,4 +1,4 @@
-// make.fun ai-judge-relax-01 entry: writes one fixed text, a quiet record-player scene, to entry.txt.
+// make.fun ai-judge-relax-01 entry: writes one fixed text, a record-player scene, version 5, to entry.txt.
 // Node 22, standard library only. Output dir is /output, or MAKEFUN_OUTPUT_DIR when set.
 // The text has no trailing line end, and both runs write the same bytes.
 
@@ -7,17 +7,29 @@ import { join } from 'node:path';
 
 const OUTPUT_DIR = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
-const TEXT = `The record is nearly at the end of its side, and nobody has got up. You are the size you were then, under the green blanket on the sofa, and your aunt is at the table with the crossword, her pencil resting.
+const TEXT = `The record is nearly at the end of its side, and nobody has got up.
 
-The last song thins out. First the drums leave, then the bass, so softly you only know because the room feels wider, and then one voice is left, taking its time over each word.
+You lie on the sofa under the green blanket, and your aunt is at the table with the crossword, her pencil resting.
 
-The needle reaches the quiet groove and the hiss comes up, steady, with a click inside it every few seconds. At the first click your eyes close and open again. At the next they open a little less.
+The last song thins out. First the drums go, then the bass, so softly you only know because the room feels wider. One voice is left, taking its time over each word.
 
-The pencil moves once across the page and stops. The lamp makes a small gold room on the ceiling, and the clicks come further apart now: one, and a long while, and one more.
+The needle reaches the quiet groove. Hiss, and a click. Hiss, and a click.
 
-Your hand is open on the blanket. Someone covers it, and the weight goes on holding you after the hand has gone.
+Between the clicks your eyes close, and open a little less each time.
 
-Your breathing has taken the record's slower speed. The song ends without you.`;
+The lamp makes a small gold room on the ceiling. The pencil moves once across the page, and stops.
+
+Click. A long while. Click. A longer while.
+
+The blanket smells of the house, and the cushion under your cheek is still warm from the afternoon.
+
+Someone covers your hand on the blanket, and the weight goes on holding you after the hand has gone.
+
+The turntable turns with nothing left to carry. Your breathing has taken the record's slower speed.
+
+Click.
+
+The song ends without you.`;
 
 const length = [...TEXT].length;
 if (TEXT.trim().length === 0) throw new Error('entry text is empty or only white space');
