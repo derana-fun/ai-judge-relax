@@ -7,17 +7,17 @@ import { join } from 'node:path';
 
 const OUTPUT_DIR = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
-const TEXT = `The record is nearly at the end of its side, and nobody has got up. You are small, on the sofa under the green blanket, and your aunt is at the table with the crossword, her pencil resting.
+const TEXT = `The record is nearly at the end of its side, and nobody has got up. You are the size you were then, under the green blanket on the sofa, and your aunt is at the table with the crossword, her pencil resting.
 
-The last song thins out. First the drums leave. Then the bass, so softly you only know because the room feels wider. Then one voice, alone, taking its time.
+The last song thins out. First the drums leave, then the bass, so softly you only know because the room feels wider, and then one voice is left, taking its time over each word.
 
-The needle reaches the quiet groove. Hiss. A click. Hiss. A longer hiss, and a click, slower.
+The needle reaches the quiet groove and the hiss comes up, steady, with a click inside it every few seconds. At the first click your eyes close and open again. At the next they open a little less.
 
-The pencil moves once across the page, and stops. The lamp makes a small gold room on the ceiling. Someone has put a second blanket over your feet, and you do not remember when.
+The pencil moves once across the page and stops. The lamp makes a small gold room on the ceiling, and the clicks come further apart now: one, and a long while, and one more.
 
-Click. A while. Click. The turntable turns with nothing left to carry.
+Your hand is open on the blanket. Someone covers it, and the weight goes on holding you after the hand has gone.
 
-Your eyes are closed now, and you did not close them. You are asleep before the record is, and the needle goes on turning in the dark without you.`;
+Your breathing has taken the record's slower speed. The song ends without you.`;
 
 const length = [...TEXT].length;
 if (TEXT.trim().length === 0) throw new Error('entry text is empty or only white space');
